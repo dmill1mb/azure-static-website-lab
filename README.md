@@ -13,7 +13,7 @@ A static website is a set of files that never change when someone visits: HTML, 
 - **Learn the two addresses:** a storage account has a website address and a blob address, and they follow different access rules.
 - **Take it down and prove it:** delete the resource group, then check from Azure and from the web that nothing is left.
 
-##LOOM Video
+## LOOM Video
 
 
 https://github.com/user-attachments/assets/c7bc8f74-01bd-4cf4-979e-537e9e1a513c
